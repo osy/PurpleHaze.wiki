@@ -1,0 +1,1 @@
+This app will never collect your data. This fact can be verified by checking the source code.
